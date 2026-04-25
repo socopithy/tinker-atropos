@@ -1,4 +1,4 @@
-from typing import List, Dict, Any
+from typing import List, Dict, Any, Optional
 from pydantic import BaseModel
 
 
@@ -51,7 +51,7 @@ class GenerateRequest(BaseModel):
     return_logprob: bool = True  # Whether to return log probabilities
     top_logprobs_num: int = 0  # Number of top logprobs to return per token
     return_text_in_logprobs: bool = False  # Whether to return text in logprobs
-    logprob_start_len: int | None = None  # Start position for logprobs (for prompt)
+    logprob_start_len: Optional[int] = None  # Start position for logprobs (for prompt)
     stream: bool = False  # Whether to stream responses
 
 

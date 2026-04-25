@@ -4,7 +4,7 @@ import time
 import numpy as np
 import torch
 import random
-from typing import Dict, Any, List
+from typing import Dict, Any, List, Optional
 
 import tinker
 from tinker.types import AdamParams, ModelInput, SamplingParams
@@ -383,7 +383,7 @@ class TinkerAtroposTrainer:
         )
 
 
-trainer: TinkerAtroposTrainer | None = None
+trainer: Optional[TinkerAtroposTrainer] = None
 
 # FastAPI server for Atropos environment to call for inference
 app = FastAPI(title="Tinker-Atropos Service")
